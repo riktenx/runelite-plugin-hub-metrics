@@ -1,5 +1,536 @@
 [
   {
+    "id": "loadout-lab",
+    "firstAddedAt": "2026-07-11T01:36:29Z",
+    "lastUpdatedAt": "2026-11-30T05:13:11Z",
+    "updateCount": 25,
+    "prCount": 26,
+    "status": "active",
+    "prsLast90d": 16
+  },
+  {
+    "id": "sword-smithing",
+    "firstAddedAt": "2026-11-30T04:30:24Z",
+    "lastUpdatedAt": "2026-11-30T04:30:24Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "bank-overhaul",
+    "firstAddedAt": "2026-11-28T23:44:38Z",
+    "lastUpdatedAt": "2026-11-30T03:44:11Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "slayer-task-timer",
+    "firstAddedAt": "2026-11-30T03:38:49Z",
+    "lastUpdatedAt": "2026-11-30T03:38:49Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "calcified-rocks-afk-timer",
+    "firstAddedAt": "2026-11-29T19:52:20Z",
+    "lastUpdatedAt": "2026-11-30T02:26:12Z",
+    "updateCount": 3,
+    "prCount": 4,
+    "status": "active",
+    "prsLast90d": 4
+  },
+  {
+    "id": "barracuda-ghost-ship",
+    "firstAddedAt": "2026-08-14T14:39:54Z",
+    "lastUpdatedAt": "2026-11-30T01:45:06Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "holy-empire",
+    "firstAddedAt": "2026-11-21T19:17:03Z",
+    "lastUpdatedAt": "2026-11-30T01:39:46Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "impling-loot-guard",
+    "firstAddedAt": "2026-11-30T01:18:25Z",
+    "lastUpdatedAt": "2026-11-30T01:18:25Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "compact-orbs",
+    "firstAddedAt": "2025-10-29T03:34:39Z",
+    "lastUpdatedAt": "2026-11-30T00:05:56Z",
+    "updateCount": 43,
+    "prCount": 44,
+    "status": "active",
+    "prsLast90d": 17
+  },
+  {
+    "id": "rune-combat-tracker",
+    "firstAddedAt": "2026-11-29T23:55:31Z",
+    "lastUpdatedAt": "2026-11-29T23:55:31Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "enhanced-ghost-sail",
+    "firstAddedAt": "2026-11-26T04:56:27Z",
+    "lastUpdatedAt": "2026-11-29T23:45:00Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "ironman-hilt-guide",
+    "firstAddedAt": "2026-11-19T16:40:17Z",
+    "lastUpdatedAt": "2026-11-29T23:39:07Z",
+    "updateCount": 11,
+    "prCount": 12,
+    "status": "active",
+    "prsLast90d": 12
+  },
+  {
+    "id": "zmi-no-lava",
+    "firstAddedAt": "2026-11-29T23:17:42Z",
+    "lastUpdatedAt": "2026-11-29T23:17:42Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "slayer-task-luck",
+    "firstAddedAt": "2026-11-22T07:54:40Z",
+    "lastUpdatedAt": "2026-11-29T23:06:56Z",
+    "updateCount": 4,
+    "prCount": 5,
+    "status": "active",
+    "prsLast90d": 5
+  },
+  {
+    "id": "active-goals",
+    "firstAddedAt": "2026-11-16T05:58:44Z",
+    "lastUpdatedAt": "2026-11-29T22:56:02Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "efficient-tears-of-guthix",
+    "firstAddedAt": "2026-10-12T17:58:19Z",
+    "lastUpdatedAt": "2026-11-29T22:40:02Z",
+    "updateCount": 7,
+    "prCount": 8,
+    "status": "active",
+    "prsLast90d": 8
+  },
+  {
+    "id": "looting-bag-viewer",
+    "firstAddedAt": "2026-09-17T20:06:44Z",
+    "lastUpdatedAt": "2026-11-29T22:29:18Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "osrs-po-polsku-korbol",
+    "firstAddedAt": "2026-11-27T20:56:18Z",
+    "lastUpdatedAt": "2026-11-29T22:24:00Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "build-shopping-list",
+    "firstAddedAt": "2026-11-29T22:03:03Z",
+    "lastUpdatedAt": "2026-11-29T22:03:03Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "enhanced-stymphikes",
+    "firstAddedAt": "2026-11-16T21:32:41Z",
+    "lastUpdatedAt": "2026-11-29T21:57:29Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "mess-hall-autopilot",
+    "firstAddedAt": "2026-11-29T21:51:59Z",
+    "lastUpdatedAt": "2026-11-29T21:51:59Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "slayer-companion",
+    "firstAddedAt": "2026-10-22T17:43:15Z",
+    "lastUpdatedAt": "2026-11-29T21:26:00Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "custom-blackout",
+    "firstAddedAt": "2026-11-29T21:20:16Z",
+    "lastUpdatedAt": "2026-11-29T21:20:16Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "soulflame-horn",
+    "firstAddedAt": "2026-08-21T00:27:17Z",
+    "lastUpdatedAt": "2026-11-29T20:13:30Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "arceuus-timers",
+    "firstAddedAt": "2023-03-31T00:51:42Z",
+    "lastUpdatedAt": "2026-11-29T19:58:00Z",
+    "updateCount": 18,
+    "prCount": 19,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "chat-xl",
+    "firstAddedAt": "2026-09-02T07:25:11Z",
+    "lastUpdatedAt": "2026-11-29T19:35:56Z",
+    "updateCount": 8,
+    "prCount": 9,
+    "status": "active",
+    "prsLast90d": 9
+  },
+  {
+    "id": "bank-number-filter",
+    "firstAddedAt": "2026-11-29T19:30:19Z",
+    "lastUpdatedAt": "2026-11-29T19:30:19Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "rich-text-notes",
+    "firstAddedAt": "2025-09-01T03:40:18Z",
+    "lastUpdatedAt": "2026-11-29T19:14:29Z",
+    "updateCount": 4,
+    "prCount": 5,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "xarth-burn-tracker",
+    "firstAddedAt": "2026-11-29T19:09:08Z",
+    "lastUpdatedAt": "2026-11-29T19:09:08Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "overload-sync",
+    "firstAddedAt": "2026-11-21T17:23:34Z",
+    "lastUpdatedAt": "2026-11-29T19:03:50Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "braindead-farm-run",
+    "firstAddedAt": "2026-11-29T18:58:33Z",
+    "lastUpdatedAt": "2026-11-29T18:58:33Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "sixth-degree",
+    "firstAddedAt": "2026-09-04T02:06:26Z",
+    "lastUpdatedAt": "2026-11-29T18:52:51Z",
+    "updateCount": 16,
+    "prCount": 17,
+    "status": "active",
+    "prsLast90d": 17
+  },
+  {
+    "id": "osmm-recording",
+    "firstAddedAt": "2026-11-29T18:47:29Z",
+    "lastUpdatedAt": "2026-11-29T18:47:29Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "notification-feed",
+    "firstAddedAt": "2026-11-16T21:27:11Z",
+    "lastUpdatedAt": "2026-11-29T18:42:13Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "runetick",
+    "firstAddedAt": "2026-11-20T06:04:14Z",
+    "lastUpdatedAt": "2026-11-29T18:36:57Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "ocellus-start-marker",
+    "firstAddedAt": "2026-11-29T18:26:22Z",
+    "lastUpdatedAt": "2026-11-29T18:26:22Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "collapsible-classic",
+    "firstAddedAt": "2026-11-29T18:21:06Z",
+    "lastUpdatedAt": "2026-11-29T18:21:06Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "prop-hunt",
+    "firstAddedAt": "2022-10-03T02:34:01Z",
+    "lastUpdatedAt": "2026-11-29T18:15:49Z",
+    "updateCount": 16,
+    "prCount": 17,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "tick-beat",
+    "firstAddedAt": "2026-11-29T18:10:33Z",
+    "lastUpdatedAt": "2026-11-29T18:10:33Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "gielinor-daily",
+    "firstAddedAt": "2026-11-29T18:05:15Z",
+    "lastUpdatedAt": "2026-11-29T18:05:15Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "osrs-clan-finder",
+    "firstAddedAt": "2026-11-26T00:00:02Z",
+    "lastUpdatedAt": "2026-11-29T17:59:57Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "patch-pilot",
+    "firstAddedAt": "2026-11-27T16:15:51Z",
+    "lastUpdatedAt": "2026-11-29T17:39:17Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "who-dropped-it",
+    "firstAddedAt": "2026-11-29T00:22:18Z",
+    "lastUpdatedAt": "2026-11-29T16:47:49Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "bank-archaeologist",
+    "firstAddedAt": "2026-11-29T16:05:40Z",
+    "lastUpdatedAt": "2026-11-29T16:05:40Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "now-what",
+    "firstAddedAt": "2026-11-03T15:38:08Z",
+    "lastUpdatedAt": "2026-11-29T16:00:08Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "prison-of-raeun",
+    "firstAddedAt": "2026-11-26T04:20:13Z",
+    "lastUpdatedAt": "2026-11-29T15:28:42Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "custom-stat-layout",
+    "firstAddedAt": "2026-09-17T14:44:50Z",
+    "lastUpdatedAt": "2026-11-29T15:12:27Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "bank-ballet",
+    "firstAddedAt": "2026-11-29T11:55:53Z",
+    "lastUpdatedAt": "2026-11-29T13:33:48Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "shortest-path",
+    "firstAddedAt": "2020-10-28T03:30:03Z",
+    "lastUpdatedAt": "2026-11-29T12:42:26Z",
+    "updateCount": 102,
+    "prCount": 104,
+    "status": "active",
+    "prsLast90d": 14
+  },
+  {
+    "id": "grind-it-events",
+    "firstAddedAt": "2026-11-28T23:00:07Z",
+    "lastUpdatedAt": "2026-11-29T12:16:41Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "bank-tweaks",
+    "firstAddedAt": "2026-02-01T16:26:29Z",
+    "lastUpdatedAt": "2026-11-29T12:10:08Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "world-map-plus",
+    "firstAddedAt": "2026-11-29T11:09:18Z",
+    "lastUpdatedAt": "2026-11-29T11:09:18Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "forgebingo",
+    "firstAddedAt": "2026-11-09T02:36:26Z",
+    "lastUpdatedAt": "2026-11-29T09:56:52Z",
+    "updateCount": 6,
+    "prCount": 7,
+    "status": "active",
+    "prsLast90d": 7
+  },
+  {
+    "id": "pb-exporter",
+    "firstAddedAt": "2026-09-17T16:45:44Z",
+    "lastUpdatedAt": "2026-11-29T09:35:48Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "farming-helper",
+    "firstAddedAt": "2026-11-24T23:07:19Z",
+    "lastUpdatedAt": "2026-11-29T06:26:17Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "plankmake-overlay",
+    "firstAddedAt": "2026-11-29T05:39:30Z",
+    "lastUpdatedAt": "2026-11-29T05:39:30Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "renatus-pvm",
+    "firstAddedAt": "2026-11-20T10:21:57Z",
+    "lastUpdatedAt": "2026-11-29T05:34:12Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "lively-fishing-spots",
+    "firstAddedAt": "2026-10-06T20:12:19Z",
+    "lastUpdatedAt": "2026-11-29T05:08:18Z",
+    "updateCount": 6,
+    "prCount": 7,
+    "status": "active",
+    "prsLast90d": 7
+  },
+  {
+    "id": "combat-check",
+    "firstAddedAt": "2026-10-13T02:56:08Z",
+    "lastUpdatedAt": "2026-11-29T04:47:21Z",
+    "updateCount": 10,
+    "prCount": 11,
+    "status": "active",
+    "prsLast90d": 11
+  },
+  {
     "id": "ka-ching",
     "firstAddedAt": "2026-07-06T03:11:32Z",
     "lastUpdatedAt": "2026-11-29T04:25:40Z",
@@ -43,15 +574,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "holy-empire",
-    "firstAddedAt": "2026-11-21T19:17:03Z",
-    "lastUpdatedAt": "2026-11-29T03:32:56Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "asset-manager",
@@ -117,24 +639,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "grind-it-events",
-    "firstAddedAt": "2026-11-28T23:00:07Z",
-    "lastUpdatedAt": "2026-11-29T01:36:56Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
-    "id": "prison-of-raeun",
-    "firstAddedAt": "2026-11-26T04:20:13Z",
-    "lastUpdatedAt": "2026-11-29T01:00:50Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 5
-  },
-  {
     "id": "mazchnaskipping",
     "firstAddedAt": "2026-03-18T03:01:09Z",
     "lastUpdatedAt": "2026-11-29T00:55:14Z",
@@ -180,15 +684,6 @@
     "prsLast90d": 9
   },
   {
-    "id": "who-dropped-it",
-    "firstAddedAt": "2026-11-29T00:22:18Z",
-    "lastUpdatedAt": "2026-11-29T00:22:18Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
     "id": "chat-hover-info",
     "firstAddedAt": "2026-10-08T11:53:39Z",
     "lastUpdatedAt": "2026-11-28T23:55:16Z",
@@ -196,15 +691,6 @@
     "prCount": 16,
     "status": "active",
     "prsLast90d": 16
-  },
-  {
-    "id": "bank-overhaul",
-    "firstAddedAt": "2026-11-28T23:44:38Z",
-    "lastUpdatedAt": "2026-11-28T23:44:38Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
   },
   {
     "id": "kill-clog",
@@ -276,7 +762,7 @@
     "updateCount": 36,
     "prCount": 37,
     "status": "active",
-    "prsLast90d": 22
+    "prsLast90d": 21
   },
   {
     "id": "nylo-death-indicators",
@@ -324,51 +810,6 @@
     "prsLast90d": 9
   },
   {
-    "id": "combat-check",
-    "firstAddedAt": "2026-10-13T02:56:08Z",
-    "lastUpdatedAt": "2026-11-28T10:42:09Z",
-    "updateCount": 9,
-    "prCount": 10,
-    "status": "active",
-    "prsLast90d": 10
-  },
-  {
-    "id": "now-what",
-    "firstAddedAt": "2026-11-03T15:38:08Z",
-    "lastUpdatedAt": "2026-11-28T09:25:25Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 5
-  },
-  {
-    "id": "ironman-hilt-guide",
-    "firstAddedAt": "2026-11-19T16:40:17Z",
-    "lastUpdatedAt": "2026-11-28T08:54:20Z",
-    "updateCount": 9,
-    "prCount": 10,
-    "status": "active",
-    "prsLast90d": 10
-  },
-  {
-    "id": "loadout-lab",
-    "firstAddedAt": "2026-07-11T01:36:29Z",
-    "lastUpdatedAt": "2026-11-28T07:57:30Z",
-    "updateCount": 24,
-    "prCount": 25,
-    "status": "active",
-    "prsLast90d": 15
-  },
-  {
-    "id": "forgebingo",
-    "firstAddedAt": "2026-11-09T02:36:26Z",
-    "lastUpdatedAt": "2026-11-28T07:25:28Z",
-    "updateCount": 5,
-    "prCount": 6,
-    "status": "active",
-    "prsLast90d": 6
-  },
-  {
     "id": "visual-ready-check",
     "firstAddedAt": "2026-11-28T07:03:30Z",
     "lastUpdatedAt": "2026-11-28T07:03:30Z",
@@ -394,15 +835,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "patch-pilot",
-    "firstAddedAt": "2026-11-27T16:15:51Z",
-    "lastUpdatedAt": "2026-11-28T04:52:43Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "2dscape",
@@ -528,16 +960,7 @@
     "updateCount": 22,
     "prCount": 23,
     "status": "active",
-    "prsLast90d": 19
-  },
-  {
-    "id": "osrs-po-polsku-korbol",
-    "firstAddedAt": "2026-11-27T20:56:18Z",
-    "lastUpdatedAt": "2026-11-27T20:56:18Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 18
   },
   {
     "id": "osrs-item-browser",
@@ -711,15 +1134,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "lively-fishing-spots",
-    "firstAddedAt": "2026-10-06T20:12:19Z",
-    "lastUpdatedAt": "2026-11-27T07:11:32Z",
-    "updateCount": 5,
-    "prCount": 6,
-    "status": "active",
-    "prsLast90d": 6
-  },
-  {
     "id": "limeytileman",
     "firstAddedAt": "2025-07-27T03:40:30Z",
     "lastUpdatedAt": "2026-11-27T04:56:39Z",
@@ -855,15 +1269,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "compact-orbs",
-    "firstAddedAt": "2025-10-29T03:34:39Z",
-    "lastUpdatedAt": "2026-11-26T16:49:22Z",
-    "updateCount": 42,
-    "prCount": 43,
-    "status": "active",
-    "prsLast90d": 16
-  },
-  {
     "id": "classic-world-selector",
     "firstAddedAt": "2026-11-25T22:18:12Z",
     "lastUpdatedAt": "2026-11-26T11:58:10Z",
@@ -880,15 +1285,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "enhanced-ghost-sail",
-    "firstAddedAt": "2026-11-26T04:56:27Z",
-    "lastUpdatedAt": "2026-11-26T09:49:19Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "left-handed",
@@ -916,15 +1312,6 @@
     "prCount": 27,
     "status": "active",
     "prsLast90d": 10
-  },
-  {
-    "id": "slayer-companion",
-    "firstAddedAt": "2026-10-22T17:43:15Z",
-    "lastUpdatedAt": "2026-11-26T06:52:22Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "fortis-profit-tracker",
@@ -981,15 +1368,6 @@
     "prsLast90d": 8
   },
   {
-    "id": "osrs-clan-finder",
-    "firstAddedAt": "2026-11-26T00:00:02Z",
-    "lastUpdatedAt": "2026-11-26T00:00:02Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
     "id": "clan-piano-tutor",
     "firstAddedAt": "2026-11-25T19:46:50Z",
     "lastUpdatedAt": "2026-11-25T23:49:01Z",
@@ -997,15 +1375,6 @@
     "prCount": 2,
     "status": "active",
     "prsLast90d": 2
-  },
-  {
-    "id": "shortest-path",
-    "firstAddedAt": "2020-10-28T03:30:03Z",
-    "lastUpdatedAt": "2026-11-25T23:12:23Z",
-    "updateCount": 101,
-    "prCount": 103,
-    "status": "active",
-    "prsLast90d": 13
   },
   {
     "id": "whos-grinding-panel",
@@ -1161,15 +1530,6 @@
     "prsLast90d": 12
   },
   {
-    "id": "enhanced-stymphikes",
-    "firstAddedAt": "2026-11-16T21:32:41Z",
-    "lastUpdatedAt": "2026-11-25T12:59:46Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 5
-  },
-  {
     "id": "sound-ider",
     "firstAddedAt": "2026-10-14T00:23:13Z",
     "lastUpdatedAt": "2026-11-25T12:43:49Z",
@@ -1229,15 +1589,6 @@
     "lastUpdatedAt": "2026-11-24T23:12:53Z",
     "updateCount": 1,
     "prCount": 2,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
-    "id": "farming-helper",
-    "firstAddedAt": "2026-11-24T23:07:19Z",
-    "lastUpdatedAt": "2026-11-24T23:07:19Z",
-    "updateCount": 0,
-    "prCount": 1,
     "status": "active",
     "prsLast90d": 1
   },
@@ -1377,15 +1728,6 @@
     "prsLast90d": 27
   },
   {
-    "id": "renatus-pvm",
-    "firstAddedAt": "2026-11-20T10:21:57Z",
-    "lastUpdatedAt": "2026-11-24T05:05:06Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 5
-  },
-  {
     "id": "goal-planner",
     "firstAddedAt": "2026-11-21T20:51:18Z",
     "lastUpdatedAt": "2026-11-24T04:59:24Z",
@@ -1474,15 +1816,6 @@
     "prCount": 6,
     "status": "active",
     "prsLast90d": 6
-  },
-  {
-    "id": "efficient-tears-of-guthix",
-    "firstAddedAt": "2026-10-12T17:58:19Z",
-    "lastUpdatedAt": "2026-11-24T02:09:05Z",
-    "updateCount": 6,
-    "prCount": 7,
-    "status": "active",
-    "prsLast90d": 7
   },
   {
     "id": "ba-gamble-tracker",
@@ -1629,15 +1962,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "overload-sync",
-    "firstAddedAt": "2026-11-21T17:23:34Z",
-    "lastUpdatedAt": "2026-11-23T07:05:45Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
     "id": "world-heatmap",
     "firstAddedAt": "2022-07-24T14:47:19Z",
     "lastUpdatedAt": "2026-11-23T05:57:16Z",
@@ -1654,15 +1978,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "slayer-task-luck",
-    "firstAddedAt": "2026-11-22T07:54:40Z",
-    "lastUpdatedAt": "2026-11-23T02:45:13Z",
-    "updateCount": 2,
-    "prCount": 3,
-    "status": "active",
-    "prsLast90d": 3
   },
   {
     "id": "project-halo",
@@ -1836,15 +2151,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "pb-exporter",
-    "firstAddedAt": "2026-09-17T16:45:44Z",
-    "lastUpdatedAt": "2026-11-22T15:53:52Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
     "id": "compass-letters",
     "firstAddedAt": "2026-11-22T14:55:30Z",
     "lastUpdatedAt": "2026-11-22T14:55:30Z",
@@ -1915,15 +2221,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "runetick",
-    "firstAddedAt": "2026-11-20T06:04:14Z",
-    "lastUpdatedAt": "2026-11-21T22:44:04Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "toa-pathwatch",
@@ -2112,7 +2409,7 @@
     "updateCount": 57,
     "prCount": 58,
     "status": "active",
-    "prsLast90d": 22
+    "prsLast90d": 21
   },
   {
     "id": "crowd-alarm",
@@ -2157,7 +2454,7 @@
     "updateCount": 11,
     "prCount": 12,
     "status": "active",
-    "prsLast90d": 10
+    "prsLast90d": 9
   },
   {
     "id": "hotkeyable-menu-swaps",
@@ -2185,15 +2482,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "active-goals",
-    "firstAddedAt": "2026-11-16T05:58:44Z",
-    "lastUpdatedAt": "2026-11-20T18:50:22Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 5
   },
   {
     "id": "trailsocial",
@@ -2319,7 +2607,7 @@
     "updateCount": 29,
     "prCount": 30,
     "status": "active",
-    "prsLast90d": 28
+    "prsLast90d": 26
   },
   {
     "id": "imajs-events",
@@ -2970,15 +3258,6 @@
     "prsLast90d": 5
   },
   {
-    "id": "notification-feed",
-    "firstAddedAt": "2026-11-16T21:27:11Z",
-    "lastUpdatedAt": "2026-11-16T21:27:11Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
     "id": "lucky-penny",
     "firstAddedAt": "2026-09-04T22:19:34Z",
     "lastUpdatedAt": "2026-11-16T21:16:36Z",
@@ -3363,7 +3642,7 @@
     "updateCount": 22,
     "prCount": 23,
     "status": "active",
-    "prsLast90d": 18
+    "prsLast90d": 17
   },
   {
     "id": "bank-templates",
@@ -3643,15 +3922,6 @@
     "prCount": 6,
     "status": "active",
     "prsLast90d": 6
-  },
-  {
-    "id": "rich-text-notes",
-    "firstAddedAt": "2025-09-01T03:40:18Z",
-    "lastUpdatedAt": "2026-11-13T22:30:37Z",
-    "updateCount": 3,
-    "prCount": 4,
-    "status": "active",
-    "prsLast90d": 1
   },
   {
     "id": "aquanite-helper",
@@ -4398,7 +4668,7 @@
     "updateCount": 15,
     "prCount": 16,
     "status": "active",
-    "prsLast90d": 6
+    "prsLast90d": 5
   },
   {
     "id": "runejourney",
@@ -4542,7 +4812,7 @@
     "updateCount": 14,
     "prCount": 15,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "npc-permadeath",
@@ -5019,7 +5289,7 @@
     "updateCount": 56,
     "prCount": 57,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "always-on-top-keybind",
@@ -5056,15 +5326,6 @@
     "prCount": 9,
     "status": "active",
     "prsLast90d": 9
-  },
-  {
-    "id": "sixth-degree",
-    "firstAddedAt": "2026-09-04T02:06:26Z",
-    "lastUpdatedAt": "2026-11-04T11:50:26Z",
-    "updateCount": 15,
-    "prCount": 16,
-    "status": "active",
-    "prsLast90d": 16
   },
   {
     "id": "ultimate-vm",
@@ -5472,15 +5733,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "arceuus-timers",
-    "firstAddedAt": "2023-03-31T00:51:42Z",
-    "lastUpdatedAt": "2026-11-01T18:27:55Z",
-    "updateCount": 17,
-    "prCount": 18,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
     "id": "manual-maggot-king-reminder",
     "firstAddedAt": "2026-11-01T17:26:06Z",
     "lastUpdatedAt": "2026-11-01T17:26:06Z",
@@ -5604,7 +5856,7 @@
     "updateCount": 22,
     "prCount": 23,
     "status": "active",
-    "prsLast90d": 20
+    "prsLast90d": 19
   },
   {
     "id": "spellbook-indicator",
@@ -6900,7 +7152,7 @@
     "updateCount": 4,
     "prCount": 5,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "custom-clan-rank-icons",
@@ -7899,7 +8151,7 @@
     "updateCount": 21,
     "prCount": 22,
     "status": "active",
-    "prsLast90d": 7
+    "prsLast90d": 6
   },
   {
     "id": "codex-provisioner",
@@ -8460,15 +8712,6 @@
     "prsLast90d": 3
   },
   {
-    "id": "custom-stat-layout",
-    "firstAddedAt": "2026-09-17T14:44:50Z",
-    "lastUpdatedAt": "2026-10-17T11:33:56Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 5
-  },
-  {
     "id": "cox-dry",
     "firstAddedAt": "2026-10-17T10:32:19Z",
     "lastUpdatedAt": "2026-10-17T10:32:19Z",
@@ -8595,15 +8838,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "soulflame-horn",
-    "firstAddedAt": "2026-08-21T00:27:17Z",
-    "lastUpdatedAt": "2026-10-16T13:04:12Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
     "id": "valuable-drop-sound",
     "firstAddedAt": "2026-09-18T16:58:12Z",
     "lastUpdatedAt": "2026-10-16T11:11:11Z",
@@ -8673,7 +8907,7 @@
     "updateCount": 13,
     "prCount": 14,
     "status": "active",
-    "prsLast90d": 11
+    "prsLast90d": 10
   },
   {
     "id": "max-cape-swap",
@@ -9897,7 +10131,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "duelscape-tcg",
@@ -9978,7 +10212,7 @@
     "updateCount": 9,
     "prCount": 10,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "bank-item-value",
@@ -10392,7 +10626,7 @@
     "updateCount": 12,
     "prCount": 13,
     "status": "active",
-    "prsLast90d": 7
+    "prsLast90d": 5
   },
   {
     "id": "barrows-crypt-kill-tracker",
@@ -10476,15 +10710,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "chat-xl",
-    "firstAddedAt": "2026-09-02T07:25:11Z",
-    "lastUpdatedAt": "2026-10-04T00:58:33Z",
-    "updateCount": 7,
-    "prCount": 8,
-    "status": "active",
-    "prsLast90d": 8
-  },
-  {
     "id": "map-autotype",
     "firstAddedAt": "2026-10-04T00:42:45Z",
     "lastUpdatedAt": "2026-10-04T00:42:45Z",
@@ -10536,7 +10761,7 @@
     "updateCount": 6,
     "prCount": 7,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "camera-keys",
@@ -10815,7 +11040,7 @@
     "updateCount": 16,
     "prCount": 17,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "discord-chat",
@@ -10878,7 +11103,7 @@
     "updateCount": 16,
     "prCount": 17,
     "status": "active",
-    "prsLast90d": 11
+    "prsLast90d": 10
   },
   {
     "id": "mlm-qol",
@@ -11292,7 +11517,7 @@
     "updateCount": 18,
     "prCount": 19,
     "status": "active",
-    "prsLast90d": 4
+    "prsLast90d": 3
   },
   {
     "id": "loot-bank-highlighter",
@@ -11607,7 +11832,7 @@
     "updateCount": 14,
     "prCount": 15,
     "status": "active",
-    "prsLast90d": 9
+    "prsLast90d": 8
   },
   {
     "id": "swarmer",
@@ -12282,7 +12507,7 @@
     "updateCount": 5,
     "prCount": 6,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "pet-pathing-and-combat",
@@ -12345,7 +12570,7 @@
     "updateCount": 3,
     "prCount": 4,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "pb-tracker-sync",
@@ -12606,7 +12831,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "three-choices",
@@ -12778,15 +13003,6 @@
     "prCount": 3,
     "status": "active",
     "prsLast90d": 3
-  },
-  {
-    "id": "looting-bag-viewer",
-    "firstAddedAt": "2026-09-17T20:06:44Z",
-    "lastUpdatedAt": "2026-09-17T20:06:44Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
   },
   {
     "id": "scavenger",
@@ -13011,7 +13227,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "slayer-best-in-bank",
@@ -13299,7 +13515,7 @@
     "updateCount": 9,
     "prCount": 10,
     "status": "active",
-    "prsLast90d": 7
+    "prsLast90d": 6
   },
   {
     "id": "auto-leuy",
@@ -13695,7 +13911,7 @@
     "updateCount": 14,
     "prCount": 15,
     "status": "active",
-    "prsLast90d": 4
+    "prsLast90d": 3
   },
   {
     "id": "gielinor-deeds",
@@ -14001,7 +14217,7 @@
     "updateCount": 3,
     "prCount": 4,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "zeah-blood-rune-tracker",
@@ -14172,7 +14388,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "zero-xp-drops",
@@ -14181,7 +14397,7 @@
     "updateCount": 6,
     "prCount": 7,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "inoculation-bracelet-notifier",
@@ -14190,7 +14406,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "clean-visuals",
@@ -14199,7 +14415,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "combatglance",
@@ -14208,7 +14424,7 @@
     "updateCount": 3,
     "prCount": 4,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "posture-check",
@@ -14217,7 +14433,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "oathfall",
@@ -14226,7 +14442,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "group-tcg",
@@ -14235,7 +14451,7 @@
     "updateCount": 4,
     "prCount": 5,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "friend-aliases",
@@ -15926,15 +16142,6 @@
     "lastUpdatedAt": "2026-08-14T15:10:37Z",
     "updateCount": 2,
     "prCount": 3,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "barracuda-ghost-ship",
-    "firstAddedAt": "2026-08-14T14:39:54Z",
-    "lastUpdatedAt": "2026-08-14T14:39:54Z",
-    "updateCount": 0,
-    "prCount": 1,
     "status": "active",
     "prsLast90d": 0
   },
@@ -22104,15 +22311,6 @@
     "prsLast90d": 0
   },
   {
-    "id": "bank-tweaks",
-    "firstAddedAt": "2026-02-01T16:26:29Z",
-    "lastUpdatedAt": "2026-02-01T16:26:29Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
     "id": "sun-keris-enhancer",
     "firstAddedAt": "2026-02-01T16:24:16Z",
     "lastUpdatedAt": "2026-02-01T16:24:16Z",
@@ -24215,15 +24413,6 @@
     "lastUpdatedAt": "2025-07-27T02:50:53Z",
     "updateCount": 2,
     "prCount": 3,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "prop-hunt",
-    "firstAddedAt": "2022-10-03T02:34:01Z",
-    "lastUpdatedAt": "2025-07-27T02:47:34Z",
-    "updateCount": 15,
-    "prCount": 16,
     "status": "active",
     "prsLast90d": 0
   },
