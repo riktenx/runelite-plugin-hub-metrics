@@ -2179,8 +2179,14 @@
   },
   {
     "week": "2026-11-30",
-    "medianHours": 1.1,
-    "p90Hours": 67.7,
-    "n": 362
+    "medianHours": 1,
+    "p90Hours": 68.3,
+    "n": 401
+  },
+  {
+    "week": "2026-12-07",
+    "medianHours": 0.6,
+    "p90Hours": 8.6,
+    "n": 9
   }
 ]

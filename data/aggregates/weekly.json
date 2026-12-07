@@ -2913,10 +2913,18 @@
   },
   {
     "week": "2026-11-30",
-    "opened": 373,
-    "merged": 338,
-    "closedUnmerged": 24,
-    "pluginsAdded": 53,
+    "opened": 416,
+    "merged": 372,
+    "closedUnmerged": 29,
+    "pluginsAdded": 63,
+    "pluginsRemoved": 0
+  },
+  {
+    "week": "2026-12-07",
+    "opened": 9,
+    "merged": 9,
+    "closedUnmerged": 0,
+    "pluginsAdded": 1,
     "pluginsRemoved": 0
   }
 ]
