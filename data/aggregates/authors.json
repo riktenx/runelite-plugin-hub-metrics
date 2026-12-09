@@ -130,14 +130,14 @@
     "mergedCount": 64
   },
   {
+    "login": "2hBuilds",
+    "prCount": 70,
+    "mergedCount": 64
+  },
+  {
     "login": "Thource",
     "prCount": 69,
     "mergedCount": 66
-  },
-  {
-    "login": "2hBuilds",
-    "prCount": 69,
-    "mergedCount": 63
   },
   {
     "login": "Nubles",
@@ -175,12 +175,12 @@
     "mergedCount": 62
   },
   {
-    "login": "iProdigy",
-    "prCount": 62,
-    "mergedCount": 60
+    "login": "stenjansarv",
+    "prCount": 63,
+    "mergedCount": 61
   },
   {
-    "login": "stenjansarv",
+    "login": "iProdigy",
     "prCount": 62,
     "mergedCount": 60
   },
@@ -245,8 +245,8 @@
     "mergedCount": 47
   },
   {
-    "login": "Matsyir",
-    "prCount": 53,
+    "login": "Hampo",
+    "prCount": 54,
     "mergedCount": 52
   }
 ]
