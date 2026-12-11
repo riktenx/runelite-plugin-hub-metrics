@@ -106,13 +106,18 @@
   },
   {
     "login": "AoceanP",
-    "prCount": 85,
-    "mergedCount": 78
+    "prCount": 89,
+    "mergedCount": 82
   },
   {
     "login": "bopsec",
     "prCount": 77,
     "mergedCount": 74
+  },
+  {
+    "login": "2hBuilds",
+    "prCount": 74,
+    "mergedCount": 66
   },
   {
     "login": "zumaad",
@@ -127,11 +132,6 @@
   {
     "login": "1504681",
     "prCount": 71,
-    "mergedCount": 64
-  },
-  {
-    "login": "2hBuilds",
-    "prCount": 70,
     "mergedCount": 64
   },
   {
@@ -170,13 +170,13 @@
     "mergedCount": 62
   },
   {
-    "login": "mablack01",
+    "login": "stenjansarv",
     "prCount": 64,
-    "mergedCount": 62
+    "mergedCount": 63
   },
   {
-    "login": "stenjansarv",
-    "prCount": 63,
+    "login": "mablack01",
+    "prCount": 64,
     "mergedCount": 62
   },
   {
@@ -235,14 +235,14 @@
     "mergedCount": 54
   },
   {
+    "login": "LogicalSoIutions",
+    "prCount": 55,
+    "mergedCount": 51
+  },
+  {
     "login": "Fiffers",
     "prCount": 54,
     "mergedCount": 48
-  },
-  {
-    "login": "LogicalSoIutions",
-    "prCount": 54,
-    "mergedCount": 50
   },
   {
     "login": "ajkatz",
