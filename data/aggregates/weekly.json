@@ -2921,10 +2921,18 @@
   },
   {
     "week": "2026-12-07",
-    "opened": 362,
-    "merged": 309,
-    "closedUnmerged": 35,
-    "pluginsAdded": 66,
+    "opened": 398,
+    "merged": 336,
+    "closedUnmerged": 38,
+    "pluginsAdded": 69,
+    "pluginsRemoved": 0
+  },
+  {
+    "week": "2026-12-14",
+    "opened": 26,
+    "merged": 24,
+    "closedUnmerged": 2,
+    "pluginsAdded": 5,
     "pluginsRemoved": 0
   }
 ]

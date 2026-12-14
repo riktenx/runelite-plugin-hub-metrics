@@ -6,8 +6,8 @@
   },
   {
     "login": "Zoinkwiz",
-    "prCount": 228,
-    "mergedCount": 225
+    "prCount": 230,
+    "mergedCount": 227
   },
   {
     "login": "LlemonDuck",
@@ -71,8 +71,8 @@
   },
   {
     "login": "JZomDev",
-    "prCount": 100,
-    "mergedCount": 96
+    "prCount": 101,
+    "mergedCount": 97
   },
   {
     "login": "l2-",
@@ -111,8 +111,8 @@
   },
   {
     "login": "2hBuilds",
-    "prCount": 78,
-    "mergedCount": 70
+    "prCount": 79,
+    "mergedCount": 72
   },
   {
     "login": "bopsec",
@@ -141,8 +141,8 @@
   },
   {
     "login": "420kc",
-    "prCount": 68,
-    "mergedCount": 60
+    "prCount": 69,
+    "mergedCount": 61
   },
   {
     "login": "Nubles",
@@ -160,6 +160,11 @@
     "mergedCount": 65
   },
   {
+    "login": "stenjansarv",
+    "prCount": 65,
+    "mergedCount": 64
+  },
+  {
     "login": "InfernoStats",
     "prCount": 64,
     "mergedCount": 60
@@ -168,11 +173,6 @@
     "login": "DapperMickie",
     "prCount": 64,
     "mergedCount": 62
-  },
-  {
-    "login": "stenjansarv",
-    "prCount": 64,
-    "mergedCount": 63
   },
   {
     "login": "mablack01",
@@ -205,6 +205,11 @@
     "mergedCount": 54
   },
   {
+    "login": "Hampo",
+    "prCount": 58,
+    "mergedCount": 56
+  },
+  {
     "login": "m0bilebtw",
     "prCount": 57,
     "mergedCount": 57
@@ -233,11 +238,6 @@
     "login": "LogicalSoIutions",
     "prCount": 56,
     "mergedCount": 51
-  },
-  {
-    "login": "Hampo",
-    "prCount": 56,
-    "mergedCount": 54
   },
   {
     "login": "Fiffers",
