@@ -116,8 +116,8 @@
   },
   {
     "login": "bopsec",
-    "prCount": 77,
-    "mergedCount": 74
+    "prCount": 78,
+    "mergedCount": 75
   },
   {
     "login": "zumaad",
@@ -155,14 +155,14 @@
     "mergedCount": 55
   },
   {
+    "login": "stenjansarv",
+    "prCount": 66,
+    "mergedCount": 64
+  },
+  {
     "login": "dillydill123",
     "prCount": 65,
     "mergedCount": 65
-  },
-  {
-    "login": "stenjansarv",
-    "prCount": 65,
-    "mergedCount": 64
   },
   {
     "login": "mablack01",
