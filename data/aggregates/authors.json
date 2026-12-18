@@ -31,8 +31,8 @@
   },
   {
     "login": "ldavid432",
-    "prCount": 143,
-    "mergedCount": 140
+    "prCount": 144,
+    "mergedCount": 141
   },
   {
     "login": "ScreteMonge",
@@ -95,14 +95,14 @@
     "mergedCount": 95
   },
   {
+    "login": "AoceanP",
+    "prCount": 95,
+    "mergedCount": 88
+  },
+  {
     "login": "ChunkyAtlas",
     "prCount": 92,
     "mergedCount": 85
-  },
-  {
-    "login": "AoceanP",
-    "prCount": 92,
-    "mergedCount": 86
   },
   {
     "login": "Endrit-alt",
@@ -116,13 +116,18 @@
   },
   {
     "login": "bopsec",
-    "prCount": 78,
-    "mergedCount": 75
+    "prCount": 79,
+    "mergedCount": 76
   },
   {
     "login": "zumaad",
     "prCount": 73,
     "mergedCount": 66
+  },
+  {
+    "login": "420kc",
+    "prCount": 72,
+    "mergedCount": 63
   },
   {
     "login": "1Defence",
@@ -133,11 +138,6 @@
     "login": "1504681",
     "prCount": 71,
     "mergedCount": 64
-  },
-  {
-    "login": "420kc",
-    "prCount": 71,
-    "mergedCount": 63
   },
   {
     "login": "Thource",
