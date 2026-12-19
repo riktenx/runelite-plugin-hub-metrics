@@ -1,5 +1,545 @@
 [
   {
+    "id": "forgebingo",
+    "firstAddedAt": "2026-11-09T02:36:26Z",
+    "lastUpdatedAt": "2026-12-19T02:54:59Z",
+    "updateCount": 11,
+    "prCount": 12,
+    "status": "active",
+    "prsLast90d": 12
+  },
+  {
+    "id": "bank-improvements",
+    "firstAddedAt": "2026-12-19T02:28:35Z",
+    "lastUpdatedAt": "2026-12-19T02:28:35Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "dry-streak-tracker",
+    "firstAddedAt": "2026-09-03T00:39:36Z",
+    "lastUpdatedAt": "2026-12-19T01:52:13Z",
+    "updateCount": 18,
+    "prCount": 19,
+    "status": "active",
+    "prsLast90d": 7
+  },
+  {
+    "id": "inventory-setups-picker",
+    "firstAddedAt": "2026-10-05T14:25:42Z",
+    "lastUpdatedAt": "2026-12-19T01:26:02Z",
+    "updateCount": 11,
+    "prCount": 12,
+    "status": "active",
+    "prsLast90d": 12
+  },
+  {
+    "id": "seed-vault-keeper",
+    "firstAddedAt": "2026-12-09T23:23:17Z",
+    "lastUpdatedAt": "2026-12-19T01:20:19Z",
+    "updateCount": 3,
+    "prCount": 4,
+    "status": "active",
+    "prsLast90d": 4
+  },
+  {
+    "id": "barracuda-trials-pathfinder",
+    "firstAddedAt": "2025-12-27T19:37:52Z",
+    "lastUpdatedAt": "2026-12-19T01:14:48Z",
+    "updateCount": 8,
+    "prCount": 9,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "wintertodt-copilot",
+    "firstAddedAt": "2026-12-19T01:08:59Z",
+    "lastUpdatedAt": "2026-12-19T01:08:59Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "tempoross-autopilot",
+    "firstAddedAt": "2026-12-19T01:03:45Z",
+    "lastUpdatedAt": "2026-12-19T01:03:45Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "herblorerecipes",
+    "firstAddedAt": "2021-05-20T20:20:29Z",
+    "lastUpdatedAt": "2026-12-19T00:48:14Z",
+    "updateCount": 31,
+    "prCount": 32,
+    "status": "active",
+    "prsLast90d": 6
+  },
+  {
+    "id": "clanhq",
+    "firstAddedAt": "2026-08-23T23:08:07Z",
+    "lastUpdatedAt": "2026-12-19T00:32:38Z",
+    "updateCount": 24,
+    "prCount": 25,
+    "status": "active",
+    "prsLast90d": 11
+  },
+  {
+    "id": "coinflow",
+    "firstAddedAt": "2026-10-02T02:22:34Z",
+    "lastUpdatedAt": "2026-12-19T00:16:25Z",
+    "updateCount": 26,
+    "prCount": 27,
+    "status": "active",
+    "prsLast90d": 27
+  },
+  {
+    "id": "gearprint",
+    "firstAddedAt": "2026-12-19T00:00:35Z",
+    "lastUpdatedAt": "2026-12-19T00:00:35Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "configurable-slayer-task-overlay",
+    "firstAddedAt": "2025-12-30T14:46:50Z",
+    "lastUpdatedAt": "2026-12-18T23:54:56Z",
+    "updateCount": 15,
+    "prCount": 16,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "hcw-killcam",
+    "firstAddedAt": "2026-12-10T00:31:47Z",
+    "lastUpdatedAt": "2026-12-18T22:58:09Z",
+    "updateCount": 6,
+    "prCount": 7,
+    "status": "active",
+    "prsLast90d": 7
+  },
+  {
+    "id": "ba-autopilot",
+    "firstAddedAt": "2026-10-28T05:15:26Z",
+    "lastUpdatedAt": "2026-12-18T22:41:29Z",
+    "updateCount": 3,
+    "prCount": 4,
+    "status": "active",
+    "prsLast90d": 4
+  },
+  {
+    "id": "equipped-weight",
+    "firstAddedAt": "2026-12-18T21:49:20Z",
+    "lastUpdatedAt": "2026-12-18T21:49:20Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "immersive-skilling",
+    "firstAddedAt": "2026-10-30T03:21:03Z",
+    "lastUpdatedAt": "2026-12-18T21:32:45Z",
+    "updateCount": 20,
+    "prCount": 21,
+    "status": "active",
+    "prsLast90d": 21
+  },
+  {
+    "id": "opponent-health-bars",
+    "firstAddedAt": "2026-12-08T01:42:27Z",
+    "lastUpdatedAt": "2026-12-18T20:28:57Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "mute-magic-trees",
+    "firstAddedAt": "2026-08-15T14:13:04Z",
+    "lastUpdatedAt": "2026-12-18T20:02:28Z",
+    "updateCount": 3,
+    "prCount": 4,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "supah-sick-loot-filter",
+    "firstAddedAt": "2026-12-01T01:52:11Z",
+    "lastUpdatedAt": "2026-12-18T19:46:51Z",
+    "updateCount": 4,
+    "prCount": 5,
+    "status": "active",
+    "prsLast90d": 5
+  },
+  {
+    "id": "another-mixology",
+    "firstAddedAt": "2026-11-01T02:33:57Z",
+    "lastUpdatedAt": "2026-12-18T19:41:10Z",
+    "updateCount": 3,
+    "prCount": 4,
+    "status": "active",
+    "prsLast90d": 4
+  },
+  {
+    "id": "quick-withdraw",
+    "firstAddedAt": "2026-12-18T19:30:16Z",
+    "lastUpdatedAt": "2026-12-18T19:30:16Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "terrain-npc-markers",
+    "firstAddedAt": "2026-12-18T17:27:02Z",
+    "lastUpdatedAt": "2026-12-18T19:14:12Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "clan-web-companion",
+    "firstAddedAt": "2026-12-16T23:44:21Z",
+    "lastUpdatedAt": "2026-12-18T18:58:00Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "random-maxing",
+    "firstAddedAt": "2026-12-18T18:52:03Z",
+    "lastUpdatedAt": "2026-12-18T18:52:03Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "420-kc",
+    "firstAddedAt": "2026-03-18T17:34:23Z",
+    "lastUpdatedAt": "2026-12-18T18:46:22Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "impling-finder",
+    "firstAddedAt": "2021-09-08T16:48:58Z",
+    "lastUpdatedAt": "2026-12-18T18:40:44Z",
+    "updateCount": 17,
+    "prCount": 18,
+    "status": "active",
+    "prsLast90d": 5
+  },
+  {
+    "id": "smooth-turning-circles",
+    "firstAddedAt": "2026-12-18T18:28:48Z",
+    "lastUpdatedAt": "2026-12-18T18:28:48Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "immersive-world",
+    "firstAddedAt": "2026-12-05T23:47:42Z",
+    "lastUpdatedAt": "2026-12-18T17:21:30Z",
+    "updateCount": 12,
+    "prCount": 13,
+    "status": "active",
+    "prsLast90d": 13
+  },
+  {
+    "id": "raid-loot-announcer",
+    "firstAddedAt": "2026-12-18T17:09:46Z",
+    "lastUpdatedAt": "2026-12-18T17:09:46Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "slayer-route",
+    "firstAddedAt": "2026-12-17T20:00:36Z",
+    "lastUpdatedAt": "2026-12-18T17:03:47Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "kill-xp-drop",
+    "firstAddedAt": "2026-12-18T16:16:14Z",
+    "lastUpdatedAt": "2026-12-18T16:16:14Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "golden-tench-log",
+    "firstAddedAt": "2026-12-18T16:05:05Z",
+    "lastUpdatedAt": "2026-12-18T16:05:05Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "trailsocial",
+    "firstAddedAt": "2026-09-17T19:02:58Z",
+    "lastUpdatedAt": "2026-12-18T15:59:29Z",
+    "updateCount": 18,
+    "prCount": 19,
+    "status": "active",
+    "prsLast90d": 18
+  },
+  {
+    "id": "ironman-helper",
+    "firstAddedAt": "2026-12-16T17:02:21Z",
+    "lastUpdatedAt": "2026-12-18T15:53:27Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "tree-running",
+    "firstAddedAt": "2026-10-28T01:48:19Z",
+    "lastUpdatedAt": "2026-12-18T15:47:13Z",
+    "updateCount": 10,
+    "prCount": 11,
+    "status": "active",
+    "prsLast90d": 11
+  },
+  {
+    "id": "bankstanding",
+    "firstAddedAt": "2026-03-14T12:31:20Z",
+    "lastUpdatedAt": "2026-12-18T15:41:37Z",
+    "updateCount": 11,
+    "prCount": 12,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "kill-clog",
+    "firstAddedAt": "2026-04-29T00:41:39Z",
+    "lastUpdatedAt": "2026-12-18T15:35:48Z",
+    "updateCount": 58,
+    "prCount": 59,
+    "status": "active",
+    "prsLast90d": 32
+  },
+  {
+    "id": "dry-humour",
+    "firstAddedAt": "2026-12-16T04:40:09Z",
+    "lastUpdatedAt": "2026-12-18T15:19:47Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 2
+  },
+  {
+    "id": "pre-hover",
+    "firstAddedAt": "2026-12-13T00:05:17Z",
+    "lastUpdatedAt": "2026-12-18T15:08:59Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
+    "id": "tidy-tabs",
+    "firstAddedAt": "2026-12-18T14:42:23Z",
+    "lastUpdatedAt": "2026-12-18T14:42:23Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "voiced-dialogue",
+    "firstAddedAt": "2026-07-01T21:16:55Z",
+    "lastUpdatedAt": "2026-12-18T12:24:07Z",
+    "updateCount": 11,
+    "prCount": 12,
+    "status": "active",
+    "prsLast90d": 4
+  },
+  {
+    "id": "slayer-prep-check",
+    "firstAddedAt": "2026-09-09T10:57:07Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "wilderness-loadouts",
+    "firstAddedAt": "2026-08-21T14:14:57Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "hide-warned-attack",
+    "firstAddedAt": "2026-07-09T15:01:28Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "valuable-drops-party",
+    "firstAddedAt": "2026-05-20T11:36:24Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "clue-juggler",
+    "firstAddedAt": "2026-01-10T18:01:39Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "level-3-clues",
+    "firstAddedAt": "2026-01-03T19:20:47Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "highlight-stackable-items",
+    "firstAddedAt": "2023-07-13T03:21:19Z",
+    "lastUpdatedAt": "2026-12-18T12:12:08Z",
+    "updateCount": 1,
+    "prCount": 2,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "space-closes-bank",
+    "firstAddedAt": "2026-12-18T11:47:51Z",
+    "lastUpdatedAt": "2026-12-18T11:47:51Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "boss-ladder",
+    "firstAddedAt": "2026-12-16T05:06:00Z",
+    "lastUpdatedAt": "2026-12-18T11:32:10Z",
+    "updateCount": 4,
+    "prCount": 5,
+    "status": "active",
+    "prsLast90d": 5
+  },
+  {
+    "id": "aio-bingo",
+    "firstAddedAt": "2026-05-16T04:17:43Z",
+    "lastUpdatedAt": "2026-12-18T11:10:44Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "syndicate-bingo",
+    "firstAddedAt": "2026-12-14T12:46:11Z",
+    "lastUpdatedAt": "2026-12-18T11:00:10Z",
+    "updateCount": 4,
+    "prCount": 5,
+    "status": "active",
+    "prsLast90d": 5
+  },
+  {
+    "id": "gp-manager",
+    "firstAddedAt": "2026-10-07T19:15:42Z",
+    "lastUpdatedAt": "2026-12-18T09:53:06Z",
+    "updateCount": 12,
+    "prCount": 13,
+    "status": "active",
+    "prsLast90d": 13
+  },
+  {
+    "id": "shortest-clue",
+    "firstAddedAt": "2025-06-20T05:41:38Z",
+    "lastUpdatedAt": "2026-12-18T09:31:56Z",
+    "updateCount": 5,
+    "prCount": 6,
+    "status": "active",
+    "prsLast90d": 4
+  },
+  {
+    "id": "pot-alert",
+    "firstAddedAt": "2026-10-31T08:26:12Z",
+    "lastUpdatedAt": "2026-12-18T09:11:23Z",
+    "updateCount": 11,
+    "prCount": 12,
+    "status": "active",
+    "prsLast90d": 12
+  },
+  {
+    "id": "pvp-leaderboard",
+    "firstAddedAt": "2025-12-12T03:55:20Z",
+    "lastUpdatedAt": "2026-12-18T05:25:39Z",
+    "updateCount": 36,
+    "prCount": 37,
+    "status": "active",
+    "prsLast90d": 13
+  },
+  {
+    "id": "on-rate",
+    "firstAddedAt": "2026-10-18T15:09:12Z",
+    "lastUpdatedAt": "2026-12-18T05:20:20Z",
+    "updateCount": 21,
+    "prCount": 22,
+    "status": "active",
+    "prsLast90d": 22
+  },
+  {
+    "id": "luck-vs-skill",
+    "firstAddedAt": "2026-12-18T05:09:12Z",
+    "lastUpdatedAt": "2026-12-18T05:09:12Z",
+    "updateCount": 0,
+    "prCount": 1,
+    "status": "active",
+    "prsLast90d": 1
+  },
+  {
+    "id": "steady-goals",
+    "firstAddedAt": "2026-12-11T05:46:58Z",
+    "lastUpdatedAt": "2026-12-18T04:37:00Z",
+    "updateCount": 2,
+    "prCount": 3,
+    "status": "active",
+    "prsLast90d": 3
+  },
+  {
     "id": "monster-log",
     "firstAddedAt": "2026-12-09T04:00:11Z",
     "lastUpdatedAt": "2026-12-18T03:03:19Z",
@@ -7,24 +547,6 @@
     "prCount": 6,
     "status": "active",
     "prsLast90d": 6
-  },
-  {
-    "id": "shortest-clue",
-    "firstAddedAt": "2025-06-20T05:41:38Z",
-    "lastUpdatedAt": "2026-12-18T02:26:57Z",
-    "updateCount": 4,
-    "prCount": 5,
-    "status": "active",
-    "prsLast90d": 3
-  },
-  {
-    "id": "coinflow",
-    "firstAddedAt": "2026-10-02T02:22:34Z",
-    "lastUpdatedAt": "2026-12-18T00:31:35Z",
-    "updateCount": 25,
-    "prCount": 26,
-    "status": "active",
-    "prsLast90d": 26
   },
   {
     "id": "required-materials",
@@ -90,33 +612,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "slayer-route",
-    "firstAddedAt": "2026-12-17T20:00:36Z",
-    "lastUpdatedAt": "2026-12-17T21:35:46Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
-    "id": "immersive-world",
-    "firstAddedAt": "2026-12-05T23:47:42Z",
-    "lastUpdatedAt": "2026-12-17T21:30:16Z",
-    "updateCount": 10,
-    "prCount": 11,
-    "status": "active",
-    "prsLast90d": 11
-  },
-  {
-    "id": "supah-sick-loot-filter",
-    "firstAddedAt": "2026-12-01T01:52:11Z",
-    "lastUpdatedAt": "2026-12-17T21:19:24Z",
-    "updateCount": 3,
-    "prCount": 4,
-    "status": "active",
-    "prsLast90d": 4
-  },
-  {
     "id": "collection-log-dryness",
     "firstAddedAt": "2026-12-06T08:43:37Z",
     "lastUpdatedAt": "2026-12-17T20:43:00Z",
@@ -171,15 +666,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "clanhq",
-    "firstAddedAt": "2026-08-23T23:08:07Z",
-    "lastUpdatedAt": "2026-12-17T19:38:40Z",
-    "updateCount": 23,
-    "prCount": 24,
-    "status": "active",
-    "prsLast90d": 10
-  },
-  {
     "id": "mega-megarares",
     "firstAddedAt": "2026-12-05T13:14:11Z",
     "lastUpdatedAt": "2026-12-17T18:46:28Z",
@@ -198,15 +684,6 @@
     "prsLast90d": 3
   },
   {
-    "id": "trailsocial",
-    "firstAddedAt": "2026-09-17T19:02:58Z",
-    "lastUpdatedAt": "2026-12-17T17:53:10Z",
-    "updateCount": 17,
-    "prCount": 18,
-    "status": "active",
-    "prsLast90d": 17
-  },
-  {
     "id": "custom-entity-highlight",
     "firstAddedAt": "2026-10-09T13:03:59Z",
     "lastUpdatedAt": "2026-12-17T16:46:11Z",
@@ -214,24 +691,6 @@
     "prCount": 6,
     "status": "active",
     "prsLast90d": 6
-  },
-  {
-    "id": "clan-web-companion",
-    "firstAddedAt": "2026-12-16T23:44:21Z",
-    "lastUpdatedAt": "2026-12-17T16:40:26Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
-    "id": "tree-running",
-    "firstAddedAt": "2026-10-28T01:48:19Z",
-    "lastUpdatedAt": "2026-12-17T15:07:18Z",
-    "updateCount": 9,
-    "prCount": 10,
-    "status": "active",
-    "prsLast90d": 10
   },
   {
     "id": "clean-chat",
@@ -264,24 +723,6 @@
     "id": "spot-finder",
     "firstAddedAt": "2026-11-27T09:06:49Z",
     "lastUpdatedAt": "2026-12-17T12:05:19Z",
-    "updateCount": 2,
-    "prCount": 3,
-    "status": "active",
-    "prsLast90d": 3
-  },
-  {
-    "id": "boss-ladder",
-    "firstAddedAt": "2026-12-16T05:06:00Z",
-    "lastUpdatedAt": "2026-12-17T11:49:25Z",
-    "updateCount": 2,
-    "prCount": 3,
-    "status": "active",
-    "prsLast90d": 3
-  },
-  {
-    "id": "seed-vault-keeper",
-    "firstAddedAt": "2026-12-09T23:23:17Z",
-    "lastUpdatedAt": "2026-12-17T11:28:09Z",
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
@@ -396,15 +837,6 @@
     "prsLast90d": 10
   },
   {
-    "id": "on-rate",
-    "firstAddedAt": "2026-10-18T15:09:12Z",
-    "lastUpdatedAt": "2026-12-16T22:52:23Z",
-    "updateCount": 20,
-    "prCount": 21,
-    "status": "active",
-    "prsLast90d": 21
-  },
-  {
     "id": "quicksplitcalc",
     "firstAddedAt": "2026-01-07T00:36:28Z",
     "lastUpdatedAt": "2026-12-16T22:41:34Z",
@@ -468,15 +900,6 @@
     "prsLast90d": 1
   },
   {
-    "id": "hcw-killcam",
-    "firstAddedAt": "2026-12-10T00:31:47Z",
-    "lastUpdatedAt": "2026-12-16T21:25:17Z",
-    "updateCount": 5,
-    "prCount": 6,
-    "status": "active",
-    "prsLast90d": 6
-  },
-  {
     "id": "advanced-map",
     "firstAddedAt": "2026-11-07T19:57:10Z",
     "lastUpdatedAt": "2026-12-16T21:13:49Z",
@@ -531,15 +954,6 @@
     "prsLast90d": 4
   },
   {
-    "id": "ironman-helper",
-    "firstAddedAt": "2026-12-16T17:02:21Z",
-    "lastUpdatedAt": "2026-12-16T17:02:21Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
     "id": "tag-ur-it",
     "firstAddedAt": "2024-02-22T17:27:21Z",
     "lastUpdatedAt": "2026-12-16T16:56:50Z",
@@ -558,15 +972,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "syndicate-bingo",
-    "firstAddedAt": "2026-12-14T12:46:11Z",
-    "lastUpdatedAt": "2026-12-16T15:37:59Z",
-    "updateCount": 3,
-    "prCount": 4,
-    "status": "active",
-    "prsLast90d": 4
-  },
-  {
     "id": "ultra-enhanced-collection-log-popups",
     "firstAddedAt": "2026-12-02T02:33:00Z",
     "lastUpdatedAt": "2026-12-16T14:24:34Z",
@@ -574,15 +979,6 @@
     "prCount": 15,
     "status": "active",
     "prsLast90d": 15
-  },
-  {
-    "id": "steady-goals",
-    "firstAddedAt": "2026-12-11T05:46:58Z",
-    "lastUpdatedAt": "2026-12-16T12:39:46Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "gielinor-goals",
@@ -600,21 +996,12 @@
     "updateCount": 25,
     "prCount": 26,
     "status": "active",
-    "prsLast90d": 17
+    "prsLast90d": 16
   },
   {
     "id": "npc-aggression-timer-plus",
     "firstAddedAt": "2026-12-16T08:11:27Z",
     "lastUpdatedAt": "2026-12-16T08:11:27Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
-    "id": "dry-humour",
-    "firstAddedAt": "2026-12-16T04:40:09Z",
-    "lastUpdatedAt": "2026-12-16T04:40:09Z",
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
@@ -691,15 +1078,6 @@
     "prCount": 11,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "kill-clog",
-    "firstAddedAt": "2026-04-29T00:41:39Z",
-    "lastUpdatedAt": "2026-12-16T02:39:17Z",
-    "updateCount": 57,
-    "prCount": 58,
-    "status": "active",
-    "prsLast90d": 31
   },
   {
     "id": "follower-buddy",
@@ -846,15 +1224,6 @@
     "prsLast90d": 4
   },
   {
-    "id": "pre-hover",
-    "firstAddedAt": "2026-12-13T00:05:17Z",
-    "lastUpdatedAt": "2026-12-15T14:07:07Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 2
-  },
-  {
     "id": "schrodingers-fish-crate",
     "firstAddedAt": "2026-12-15T11:37:30Z",
     "lastUpdatedAt": "2026-12-15T11:37:30Z",
@@ -889,15 +1258,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "another-mixology",
-    "firstAddedAt": "2026-11-01T02:33:57Z",
-    "lastUpdatedAt": "2026-12-15T04:10:36Z",
-    "updateCount": 2,
-    "prCount": 3,
-    "status": "active",
-    "prsLast90d": 3
   },
   {
     "id": "forestry-goals",
@@ -969,7 +1329,7 @@
     "updateCount": 19,
     "prCount": 20,
     "status": "active",
-    "prsLast90d": 6
+    "prsLast90d": 5
   },
   {
     "id": "battle-mage-mode",
@@ -987,7 +1347,7 @@
     "updateCount": 25,
     "prCount": 26,
     "status": "active",
-    "prsLast90d": 12
+    "prsLast90d": 11
   },
   {
     "id": "elite-diary",
@@ -1530,15 +1890,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "forgebingo",
-    "firstAddedAt": "2026-11-09T02:36:26Z",
-    "lastUpdatedAt": "2026-12-13T03:28:41Z",
-    "updateCount": 10,
-    "prCount": 11,
-    "status": "active",
-    "prsLast90d": 11
-  },
-  {
     "id": "retro-npc-swapper",
     "firstAddedAt": "2026-09-03T16:51:26Z",
     "lastUpdatedAt": "2026-12-13T03:07:26Z",
@@ -1998,15 +2349,6 @@
     "prsLast90d": 21
   },
   {
-    "id": "gp-manager",
-    "firstAddedAt": "2026-10-07T19:15:42Z",
-    "lastUpdatedAt": "2026-12-11T11:13:20Z",
-    "updateCount": 11,
-    "prCount": 12,
-    "status": "active",
-    "prsLast90d": 12
-  },
-  {
     "id": "uim-herb-xp",
     "firstAddedAt": "2026-12-07T21:05:43Z",
     "lastUpdatedAt": "2026-12-11T10:51:26Z",
@@ -2112,7 +2454,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "sanguinesti-rockslide-reminder",
@@ -2131,15 +2473,6 @@
     "prCount": 3,
     "status": "active",
     "prsLast90d": 3
-  },
-  {
-    "id": "impling-finder",
-    "firstAddedAt": "2021-09-08T16:48:58Z",
-    "lastUpdatedAt": "2026-12-10T15:40:27Z",
-    "updateCount": 16,
-    "prCount": 17,
-    "status": "active",
-    "prsLast90d": 4
   },
   {
     "id": "log-adviser",
@@ -2349,15 +2682,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "herblorerecipes",
-    "firstAddedAt": "2021-05-20T20:20:29Z",
-    "lastUpdatedAt": "2026-12-09T05:09:20Z",
-    "updateCount": 29,
-    "prCount": 30,
-    "status": "active",
-    "prsLast90d": 4
-  },
-  {
     "id": "herblore-planner",
     "firstAddedAt": "2026-12-09T04:38:01Z",
     "lastUpdatedAt": "2026-12-09T04:38:01Z",
@@ -2547,22 +2871,13 @@
     "prsLast90d": 2
   },
   {
-    "id": "opponent-health-bars",
-    "firstAddedAt": "2026-12-08T01:42:27Z",
-    "lastUpdatedAt": "2026-12-08T01:42:27Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
     "id": "nightlegion",
     "firstAddedAt": "2026-08-27T10:02:34Z",
     "lastUpdatedAt": "2026-12-08T00:33:27Z",
     "updateCount": 13,
     "prCount": 14,
     "status": "active",
-    "prsLast90d": 4
+    "prsLast90d": 3
   },
   {
     "id": "ge-high-alch",
@@ -2607,16 +2922,7 @@
     "updateCount": 5,
     "prCount": 6,
     "status": "active",
-    "prsLast90d": 3
-  },
-  {
-    "id": "inventory-setups-picker",
-    "firstAddedAt": "2026-10-05T14:25:42Z",
-    "lastUpdatedAt": "2026-12-07T17:36:32Z",
-    "updateCount": 9,
-    "prCount": 10,
-    "status": "active",
-    "prsLast90d": 10
+    "prsLast90d": 2
   },
   {
     "id": "bank-recall",
@@ -3012,7 +3318,7 @@
     "updateCount": 15,
     "prCount": 16,
     "status": "active",
-    "prsLast90d": 11
+    "prsLast90d": 10
   },
   {
     "id": "farm-run-optimizer",
@@ -3130,15 +3436,6 @@
     "prCount": 7,
     "status": "active",
     "prsLast90d": 7
-  },
-  {
-    "id": "pot-alert",
-    "firstAddedAt": "2026-10-31T08:26:12Z",
-    "lastUpdatedAt": "2026-12-05T09:57:04Z",
-    "updateCount": 10,
-    "prCount": 11,
-    "status": "active",
-    "prsLast90d": 11
   },
   {
     "id": "asgardians-clan",
@@ -3510,15 +3807,6 @@
     "prsLast90d": 15
   },
   {
-    "id": "voiced-dialogue",
-    "firstAddedAt": "2026-07-01T21:16:55Z",
-    "lastUpdatedAt": "2026-12-03T01:43:42Z",
-    "updateCount": 10,
-    "prCount": 11,
-    "status": "active",
-    "prsLast90d": 3
-  },
-  {
     "id": "rumour-reminder",
     "firstAddedAt": "2024-04-09T04:06:34Z",
     "lastUpdatedAt": "2026-12-03T01:28:01Z",
@@ -3534,7 +3822,7 @@
     "updateCount": 13,
     "prCount": 14,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "tfa-splits-tracker",
@@ -3573,15 +3861,6 @@
     "prsLast90d": 2
   },
   {
-    "id": "immersive-skilling",
-    "firstAddedAt": "2026-10-30T03:21:03Z",
-    "lastUpdatedAt": "2026-12-02T21:59:33Z",
-    "updateCount": 19,
-    "prCount": 20,
-    "status": "active",
-    "prsLast90d": 20
-  },
-  {
     "id": "postie-pete",
     "firstAddedAt": "2026-11-20T09:45:55Z",
     "lastUpdatedAt": "2026-12-02T21:53:51Z",
@@ -3589,15 +3868,6 @@
     "prCount": 6,
     "status": "active",
     "prsLast90d": 6
-  },
-  {
-    "id": "pvp-leaderboard",
-    "firstAddedAt": "2025-12-12T03:55:20Z",
-    "lastUpdatedAt": "2026-12-02T21:36:46Z",
-    "updateCount": 35,
-    "prCount": 36,
-    "status": "active",
-    "prsLast90d": 12
   },
   {
     "id": "time-tracking-popups",
@@ -4803,7 +5073,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "temporary-rebuild-bank",
@@ -5820,7 +6090,7 @@
     "updateCount": 40,
     "prCount": 41,
     "status": "active",
-    "prsLast90d": 24
+    "prsLast90d": 22
   },
   {
     "id": "cooldown-overlays",
@@ -5884,15 +6154,6 @@
     "prCount": 1,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "mute-magic-trees",
-    "firstAddedAt": "2026-08-15T14:13:04Z",
-    "lastUpdatedAt": "2026-11-18T18:52:09Z",
-    "updateCount": 2,
-    "prCount": 3,
-    "status": "active",
-    "prsLast90d": 2
   },
   {
     "id": "account-build-planner",
@@ -6000,7 +6261,7 @@
     "updateCount": 24,
     "prCount": 25,
     "status": "active",
-    "prsLast90d": 21
+    "prsLast90d": 20
   },
   {
     "id": "rooftop-obstacle-preview",
@@ -6432,7 +6693,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "chat-item-pricer-and-tooltips",
@@ -6882,7 +7143,7 @@
     "updateCount": 5,
     "prCount": 6,
     "status": "active",
-    "prsLast90d": 6
+    "prsLast90d": 5
   },
   {
     "id": "fart-teleports",
@@ -7323,7 +7584,7 @@
     "updateCount": 21,
     "prCount": 22,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "runejourney",
@@ -7719,7 +7980,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "chunkblazer",
@@ -7772,15 +8033,6 @@
     "lastUpdatedAt": "2026-11-05T12:32:38Z",
     "updateCount": 13,
     "prCount": 14,
-    "status": "active",
-    "prsLast90d": 3
-  },
-  {
-    "id": "ba-autopilot",
-    "firstAddedAt": "2026-10-28T05:15:26Z",
-    "lastUpdatedAt": "2026-11-05T08:10:57Z",
-    "updateCount": 2,
-    "prCount": 3,
     "status": "active",
     "prsLast90d": 3
   },
@@ -7989,7 +8241,7 @@
     "updateCount": 6,
     "prCount": 7,
     "status": "active",
-    "prsLast90d": 7
+    "prsLast90d": 6
   },
   {
     "id": "wom-utils",
@@ -8168,15 +8420,6 @@
     "lastUpdatedAt": "2026-11-02T00:18:46Z",
     "updateCount": 11,
     "prCount": 12,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
-    "id": "barracuda-trials-pathfinder",
-    "firstAddedAt": "2025-12-27T19:37:52Z",
-    "lastUpdatedAt": "2026-11-02T00:08:18Z",
-    "updateCount": 7,
-    "prCount": 8,
     "status": "active",
     "prsLast90d": 1
   },
@@ -8620,15 +8863,6 @@
     "prCount": 4,
     "status": "active",
     "prsLast90d": 1
-  },
-  {
-    "id": "dry-streak-tracker",
-    "firstAddedAt": "2026-09-03T00:39:36Z",
-    "lastUpdatedAt": "2026-10-29T13:31:09Z",
-    "updateCount": 17,
-    "prCount": 18,
-    "status": "active",
-    "prsLast90d": 6
   },
   {
     "id": "map-teleport-highlighter",
@@ -9375,7 +9609,7 @@
     "updateCount": 6,
     "prCount": 7,
     "status": "active",
-    "prsLast90d": 7
+    "prsLast90d": 6
   },
   {
     "id": "contextual-cursor",
@@ -9384,7 +9618,7 @@
     "updateCount": 58,
     "prCount": 59,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "zero-to-max",
@@ -9536,15 +9770,6 @@
     "lastUpdatedAt": "2026-10-25T01:54:28Z",
     "updateCount": 0,
     "prCount": 1,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
-    "id": "420-kc",
-    "firstAddedAt": "2026-03-18T17:34:23Z",
-    "lastUpdatedAt": "2026-10-25T01:13:22Z",
-    "updateCount": 4,
-    "prCount": 5,
     "status": "active",
     "prsLast90d": 1
   },
@@ -9816,7 +10041,7 @@
     "updateCount": 12,
     "prCount": 13,
     "status": "active",
-    "prsLast90d": 8
+    "prsLast90d": 5
   },
   {
     "id": "stop-casting-on-pets",
@@ -10149,7 +10374,7 @@
     "updateCount": 4,
     "prCount": 5,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "zulrah-profit-tracker",
@@ -11436,7 +11661,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "sith-clan-plugin",
@@ -12687,7 +12912,7 @@
     "updateCount": 7,
     "prCount": 8,
     "status": "active",
-    "prsLast90d": 5
+    "prsLast90d": 4
   },
   {
     "id": "misclickers-clan-bingo",
@@ -12813,7 +13038,7 @@
     "updateCount": 4,
     "prCount": 5,
     "status": "active",
-    "prsLast90d": 4
+    "prsLast90d": 3
   },
   {
     "id": "swing-rainbow",
@@ -13047,7 +13272,7 @@
     "updateCount": 4,
     "prCount": 5,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "live-right-now",
@@ -13118,15 +13343,6 @@
     "lastUpdatedAt": "2026-10-02T05:52:28Z",
     "updateCount": 5,
     "prCount": 6,
-    "status": "active",
-    "prsLast90d": 1
-  },
-  {
-    "id": "configurable-slayer-task-overlay",
-    "firstAddedAt": "2025-12-30T14:46:50Z",
-    "lastUpdatedAt": "2026-10-02T04:15:45Z",
-    "updateCount": 14,
-    "prCount": 15,
     "status": "active",
     "prsLast90d": 1
   },
@@ -13299,7 +13515,7 @@
     "updateCount": 16,
     "prCount": 17,
     "status": "active",
-    "prsLast90d": 13
+    "prsLast90d": 12
   },
   {
     "id": "flipx",
@@ -13758,7 +13974,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "exchange-logger",
@@ -13938,7 +14154,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "gear-flash",
@@ -13965,7 +14181,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 2
+    "prsLast90d": 1
   },
   {
     "id": "dude-wheres-my-stuff",
@@ -14397,7 +14613,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "bingo-team-helper",
@@ -14694,7 +14910,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 3
+    "prsLast90d": 2
   },
   {
     "id": "barcrawl",
@@ -14739,7 +14955,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "bis-loadouts",
@@ -14748,7 +14964,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "0-xp-drops",
@@ -14757,7 +14973,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "clan-chat-censor",
@@ -14766,7 +14982,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "versatile-logger",
@@ -14775,7 +14991,7 @@
     "updateCount": 1,
     "prCount": 2,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "bronzeman-pvp-tcg",
@@ -14784,7 +15000,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "ground-item-colour-groups",
@@ -14793,16 +15009,7 @@
     "updateCount": 2,
     "prCount": 3,
     "status": "active",
-    "prsLast90d": 1
-  },
-  {
-    "id": "valuable-drops-party",
-    "firstAddedAt": "2026-05-20T11:36:24Z",
-    "lastUpdatedAt": "2026-09-19T08:43:38Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "camera-scenes",
@@ -14811,7 +15018,7 @@
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
-    "prsLast90d": 1
+    "prsLast90d": 0
   },
   {
     "id": "tob-mistake-tracker",
@@ -15692,15 +15899,6 @@
     "lastUpdatedAt": "2026-09-09T18:53:54Z",
     "updateCount": 1,
     "prCount": 2,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "slayer-prep-check",
-    "firstAddedAt": "2026-09-09T10:57:07Z",
-    "lastUpdatedAt": "2026-09-09T10:57:07Z",
-    "updateCount": 0,
-    "prCount": 1,
     "status": "active",
     "prsLast90d": 0
   },
@@ -17523,15 +17721,6 @@
     "prsLast90d": 0
   },
   {
-    "id": "wilderness-loadouts",
-    "firstAddedAt": "2026-08-21T14:14:57Z",
-    "lastUpdatedAt": "2026-08-22T03:03:24Z",
-    "updateCount": 1,
-    "prCount": 2,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
     "id": "cardcore-party",
     "firstAddedAt": "2026-08-07T22:08:31Z",
     "lastUpdatedAt": "2026-08-22T02:26:51Z",
@@ -19062,15 +19251,6 @@
     "prsLast90d": 0
   },
   {
-    "id": "bankstanding",
-    "firstAddedAt": "2026-03-14T12:31:20Z",
-    "lastUpdatedAt": "2026-07-25T09:55:57Z",
-    "updateCount": 10,
-    "prCount": 11,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
     "id": "items-to-text",
     "firstAddedAt": "2026-07-25T03:05:44Z",
     "lastUpdatedAt": "2026-07-25T03:05:44Z",
@@ -19157,15 +19337,6 @@
     "lastUpdatedAt": "2026-07-21T16:27:05Z",
     "updateCount": 0,
     "prCount": 1,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "aio-bingo",
-    "firstAddedAt": "2026-05-16T04:17:43Z",
-    "lastUpdatedAt": "2026-07-21T15:25:14Z",
-    "updateCount": 1,
-    "prCount": 2,
     "status": "active",
     "prsLast90d": 0
   },
@@ -19850,15 +20021,6 @@
     "lastUpdatedAt": "2026-07-09T21:36:16Z",
     "updateCount": 1,
     "prCount": 2,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "hide-warned-attack",
-    "firstAddedAt": "2026-07-09T15:01:28Z",
-    "lastUpdatedAt": "2026-07-09T15:01:28Z",
-    "updateCount": 0,
-    "prCount": 1,
     "status": "active",
     "prsLast90d": 0
   },
@@ -24381,15 +24543,6 @@
     "prsLast90d": 0
   },
   {
-    "id": "clue-juggler",
-    "firstAddedAt": "2026-01-10T18:01:39Z",
-    "lastUpdatedAt": "2026-01-10T18:01:39Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
     "id": "remaining-casts",
     "firstAddedAt": "2023-01-13T23:57:27Z",
     "lastUpdatedAt": "2026-01-09T14:15:54Z",
@@ -24474,15 +24627,6 @@
     "id": "chat-scroll-lock",
     "firstAddedAt": "2026-01-03T19:22:13Z",
     "lastUpdatedAt": "2026-01-03T19:22:13Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "level-3-clues",
-    "firstAddedAt": "2026-01-03T19:20:47Z",
-    "lastUpdatedAt": "2026-01-03T19:20:47Z",
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
@@ -29586,15 +29730,6 @@
     "id": "translation-plugin",
     "firstAddedAt": "2023-07-17T17:45:54Z",
     "lastUpdatedAt": "2023-07-17T17:45:54Z",
-    "updateCount": 0,
-    "prCount": 1,
-    "status": "active",
-    "prsLast90d": 0
-  },
-  {
-    "id": "highlight-stackable-items",
-    "firstAddedAt": "2023-07-13T03:21:19Z",
-    "lastUpdatedAt": "2023-07-13T03:21:19Z",
     "updateCount": 0,
     "prCount": 1,
     "status": "active",
