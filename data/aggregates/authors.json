@@ -26,8 +26,8 @@
   },
   {
     "login": "TicTac7x",
-    "prCount": 156,
-    "mergedCount": 147
+    "prCount": 157,
+    "mergedCount": 148
   },
   {
     "login": "ldavid432",
@@ -40,14 +40,14 @@
     "mergedCount": 132
   },
   {
+    "login": "wukuna",
+    "prCount": 136,
+    "mergedCount": 127
+  },
+  {
     "login": "aHooder",
     "prCount": 133,
     "mergedCount": 132
-  },
-  {
-    "login": "wukuna",
-    "prCount": 130,
-    "mergedCount": 124
   },
   {
     "login": "raiyni",
@@ -112,7 +112,7 @@
   {
     "login": "2hBuilds",
     "prCount": 80,
-    "mergedCount": 73
+    "mergedCount": 74
   },
   {
     "login": "bopsec",
@@ -121,8 +121,8 @@
   },
   {
     "login": "420kc",
-    "prCount": 74,
-    "mergedCount": 66
+    "prCount": 75,
+    "mergedCount": 67
   },
   {
     "login": "zumaad",
@@ -190,6 +190,11 @@
     "mergedCount": 60
   },
   {
+    "login": "UserD40",
+    "prCount": 61,
+    "mergedCount": 49
+  },
+  {
     "login": "SuperNerdEric",
     "prCount": 60,
     "mergedCount": 56
@@ -198,11 +203,6 @@
     "login": "arbeerby-pixel",
     "prCount": 60,
     "mergedCount": 56
-  },
-  {
-    "login": "UserD40",
-    "prCount": 59,
-    "mergedCount": 48
   },
   {
     "login": "LogicalSoIutions",
