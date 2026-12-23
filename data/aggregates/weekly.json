@@ -2937,10 +2937,10 @@
   },
   {
     "week": "2026-12-21",
-    "opened": 88,
-    "merged": 61,
-    "closedUnmerged": 7,
-    "pluginsAdded": 16,
+    "opened": 168,
+    "merged": 125,
+    "closedUnmerged": 13,
+    "pluginsAdded": 27,
     "pluginsRemoved": 0
   }
 ]
