@@ -7,12 +7,12 @@
   {
     "login": "Zoinkwiz",
     "prCount": 231,
-    "mergedCount": 228
+    "mergedCount": 229
   },
   {
     "login": "LlemonDuck",
     "prCount": 213,
-    "mergedCount": 210
+    "mergedCount": 211
   },
   {
     "login": "Skretzo",
@@ -31,8 +31,8 @@
   },
   {
     "login": "ldavid432",
-    "prCount": 144,
-    "mergedCount": 141
+    "prCount": 145,
+    "mergedCount": 142
   },
   {
     "login": "ScreteMonge",
@@ -71,8 +71,8 @@
   },
   {
     "login": "AoceanP",
-    "prCount": 107,
-    "mergedCount": 98
+    "prCount": 110,
+    "mergedCount": 100
   },
   {
     "login": "JZomDev",
@@ -111,8 +111,8 @@
   },
   {
     "login": "2hBuilds",
-    "prCount": 81,
-    "mergedCount": 75
+    "prCount": 82,
+    "mergedCount": 76
   },
   {
     "login": "bopsec",
@@ -160,17 +160,17 @@
     "mergedCount": 64
   },
   {
+    "login": "mablack01",
+    "prCount": 66,
+    "mergedCount": 64
+  },
+  {
     "login": "dillydill123",
     "prCount": 65,
     "mergedCount": 65
   },
   {
     "login": "DapperMickie",
-    "prCount": 65,
-    "mergedCount": 63
-  },
-  {
-    "login": "mablack01",
     "prCount": 65,
     "mergedCount": 63
   },
@@ -186,8 +186,8 @@
   },
   {
     "login": "guillaume009",
-    "prCount": 61,
-    "mergedCount": 60
+    "prCount": 62,
+    "mergedCount": 61
   },
   {
     "login": "UserD40",
@@ -240,12 +240,12 @@
     "mergedCount": 56
   },
   {
-    "login": "Fiffers",
-    "prCount": 54,
+    "login": "ajkatz",
+    "prCount": 55,
     "mergedCount": 48
   },
   {
-    "login": "ajkatz",
+    "login": "Fiffers",
     "prCount": 54,
     "mergedCount": 48
   }
