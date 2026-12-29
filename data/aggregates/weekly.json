@@ -2945,10 +2945,10 @@
   },
   {
     "week": "2026-12-28",
-    "opened": 18,
-    "merged": 24,
-    "closedUnmerged": 1,
-    "pluginsAdded": 6,
+    "opened": 89,
+    "merged": 85,
+    "closedUnmerged": 5,
+    "pluginsAdded": 22,
     "pluginsRemoved": 0
   }
 ]
