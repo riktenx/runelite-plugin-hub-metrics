@@ -111,8 +111,8 @@
   },
   {
     "login": "2hBuilds",
-    "prCount": 83,
-    "mergedCount": 76
+    "prCount": 87,
+    "mergedCount": 80
   },
   {
     "login": "bopsec",
@@ -157,6 +157,11 @@
   {
     "login": "mablack01",
     "prCount": 67,
+    "mergedCount": 65
+  },
+  {
+    "login": "DapperMickie",
+    "prCount": 66,
     "mergedCount": 64
   },
   {
@@ -168,11 +173,6 @@
     "login": "dillydill123",
     "prCount": 65,
     "mergedCount": 65
-  },
-  {
-    "login": "DapperMickie",
-    "prCount": 65,
-    "mergedCount": 63
   },
   {
     "login": "InfernoStats",
@@ -210,12 +210,12 @@
     "mergedCount": 56
   },
   {
-    "login": "Hampo",
-    "prCount": 58,
-    "mergedCount": 56
+    "login": "Jin-Jiyunsun",
+    "prCount": 60,
+    "mergedCount": 58
   },
   {
-    "login": "Jin-Jiyunsun",
+    "login": "Hampo",
     "prCount": 58,
     "mergedCount": 56
   },
